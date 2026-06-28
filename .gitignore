@@ -1,0 +1,7 @@
+node_modules/
+input/
+output/
+.vscode/
+*.gif
+*.mp4
+*.mov

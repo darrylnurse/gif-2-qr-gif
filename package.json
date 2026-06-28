@@ -1,0 +1,17 @@
+{
+  "name": "gif-to-qr-code",
+  "version": "1.0.0",
+  "description": "Convert a GIF into a GIF of artistic QR codes — each frame is a scannable QR styled with that frame's colors",
+  "main": "qrGif.js",
+  "scripts": {
+    "convert": "node qrGif.js"
+  },
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.3",
+    "gif-encoder-2": "^1.0.4",
+    "jsqr": "^1.4.0",
+    "omggif": "^1.0.10",
+    "qrcode": "^1.5.3",
+    "sharp": "^0.33.0"
+  }
+}
